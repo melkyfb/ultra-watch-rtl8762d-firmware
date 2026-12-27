@@ -1,0 +1,15 @@
+# Dumps do firmware do fabricante nunca entram no Git
+*.bin
+*.dump
+dumps/
+
+# Build
+build/
+*.elf
+*.hex
+*.map
+*.o
+
+# Python
+__pycache__/
+*.pyc
